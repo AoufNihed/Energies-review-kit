@@ -1,32 +1,60 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
-  <img src="docs/assets/banner-light.svg" alt="Energies Review Kit: every manuscript, one review flow" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/intro-dark.svg">
+  <img src="docs/assets/intro-light.svg" alt="Manuscript, data, code, references, ethics and figures flow into one output: Review" width="100%">
 </picture>
-
-</div>
 
 # Energies Review Kit
 
-Claude skills and an MCP server for reviewing manuscripts for **MDPI _Energies_**. You can use it as an invited reviewer or as an author checking a paper before submission.
+**Every manuscript. One review flow.**
 
-- **3 skills** give Claude the review method: an orchestrator, a compliance checklist and an ethics/data checklist.
-- **An MCP server** does the mechanical checking, so Claude reports evidence instead of guessing. It reads PDF, DOCX and LaTeX files, then checks the abstract, keywords, sections, back-matter statements, Data Availability wording, the GenAI statement, citation order, unused references, acronyms, units, decimal commas, figure order and software versions. It also looks up DOIs on Crossref.
-- **A command-line tool** (`energies-check`) runs the same checks without Claude.
+Claude skills and an MCP server to review manuscripts for **MDPI _Energies_**, as an invited reviewer or as an author before submission.
 
-> The checks are evidence for a human reviewer, not the verdict. Novelty, soundness and fairness of baselines stay with you.
+[Quick start](#quick-start) · [How it works](#how-it-works) · [What it checks](#what-it-checks) · [Install](#install) · [Tools](#mcp-tools) · [Contribute](#help-build-it)
+
+![License: MIT](https://img.shields.io/badge/license-MIT-0E1A3A) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-8A94A6) ![MCP](https://img.shields.io/badge/MCP-server-0E1A3A)
+
+</div>
+
+---
+
+## Quick start
+
+1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
+2. In Claude Code, add the plugin:
+
+   ```
+   /plugin marketplace add AoufNihed/Energies-review-kit
+   /plugin install energies-review-kit@energies-review-kit
+   ```
+
+3. Ask Claude:
+
+   > Review `C:/papers/manuscript.pdf` for Energies as a reviewer.
+
+   > Pre-submission check of my paper `paper.docx` for Energies (author mode).
+
+You get an MDPI-style report: summary, major and minor comments with locations, the checklist tables, the rating form and a recommendation. In author mode you get a fix list instead: Blocking → Important → Nice-to-have.
 
 ## How it works
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/flow-dark.svg">
-  <img src="docs/assets/flow-light.svg" alt="PDF, Word, LaTeX, references, DOIs and statements go into one check, which gives a review report, a fix list and a checklist table" width="100%">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/who-does-what-dark.svg">
   <img src="docs/assets/who-does-what-light.svg" alt="Who does what: the skills guide, the MCP server checks, the reviewer decides" width="100%">
+</picture>
+
+| Part | What it does |
+|---|---|
+| **3 skills** | The review method: an orchestrator, a compliance checklist and an ethics & data checklist |
+| **MCP server** | The mechanical checking, so Claude reports evidence with line numbers instead of guessing |
+| **CLI** (`energies-check`) | The same checks without Claude |
+
+> The checks are evidence for a human reviewer, not the verdict. Novelty, soundness and fairness of baselines stay with you.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/flow-dark.svg">
+  <img src="docs/assets/flow-light.svg" alt="PDF, Word, LaTeX, references, DOIs and statements go into one check, which gives a review report, a fix list and a checklist table" width="100%">
 </picture>
 
 ## What it checks
@@ -44,18 +72,18 @@ Claude skills and an MCP server for reviewing manuscripts for **MDPI _Energies_*
 
 ## Install
 
-You need [uv](https://docs.astral.sh/uv/getting-started/installation/) (it installs Python and the dependencies for you).
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/). It installs Python and the dependencies for you.
 
-### Option A: Claude Code plugin (skills + MCP server together)
+### A. Claude Code plugin (skills + MCP server together)
 
 ```
 /plugin marketplace add AoufNihed/Energies-review-kit
 /plugin install energies-review-kit@energies-review-kit
 ```
 
-For a local copy, use the folder path instead of the GitHub name: `/plugin marketplace add C:/path/to/energies-review-kit`.
+For a local copy, use the folder path instead: `/plugin marketplace add C:/path/to/energies-review-kit`.
 
-### Option B: MCP server only (Claude Desktop, Claude Code, Cursor, any MCP client)
+### B. MCP server only (Claude Desktop, Claude Code, Cursor, any MCP client)
 
 Claude Code:
 
@@ -76,26 +104,16 @@ Claude Desktop: add this to `claude_desktop_config.json` (Settings → Developer
 }
 ```
 
-To install the skills on claude.ai or in Claude Desktop, zip each folder under `skills/` and upload it under Settings → Capabilities → Skills.
+To use the skills on claude.ai or in Claude Desktop, zip each folder under `skills/` and upload it under Settings → Capabilities → Skills.
 
-### Option C: command line only
+### C. Command line only
 
 ```
 uvx --from git+https://github.com/AoufNihed/Energies-review-kit energies-check paper.pdf
 uvx --from git+https://github.com/AoufNihed/Energies-review-kit energies-check paper.docx --dois --json
 ```
 
-## Use
-
-In Claude, ask:
-
-> Review `C:/papers/manuscript.pdf` for Energies as a reviewer.
-
-> Pre-submission check of my paper `paper.docx` for Energies (author mode).
-
-You can also choose the `review_manuscript` or `presubmission_fix_list` prompt from the MCP prompt menu.
-
-### MCP tools
+## MCP tools
 
 | Tool | Purpose |
 |---|---|
@@ -106,7 +124,20 @@ You can also choose the `review_manuscript` or `presubmission_fix_list` prompt f
 | `verify_dois(dois \| path)` | Crossref lookup: found / not found / title mismatch / retracted |
 | `get_checklist(name)` | The skill text (also exposed as `energies://skills/...` resources) |
 
-## Develop
+Prompts: `review_manuscript` (reviewer report) and `presubmission_fix_list` (author mode).
+
+## Help build it
+
+The heuristics get better with real cases. See [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contributions are:
+
+1. **Wrong results**: a check that was wrong on your paper (send the snippet, not the paper).
+2. **Rule updates**: MDPI changes its instructions. [docs/SOURCES.md](docs/SOURCES.md) records what each rule is based on and when it was last checked.
+3. **Domain add-ons**: checks for your subfield (PV, wind, batteries, hydrogen, HVDC, protection, markets…).
+
+What comes next is in the [roadmap](docs/ROADMAP.md).
+
+<details>
+<summary><b>Develop</b></summary>
 
 ```
 uv sync --extra dev
@@ -114,8 +145,6 @@ uv run pytest
 uv run python tests/smoke_mcp.py      # starts the server over stdio and calls its tools
 uv run energies-check tests/fixtures/sample_manuscript.md
 ```
-
-The layout:
 
 ```
 .claude-plugin/        plugin + marketplace manifests
@@ -128,21 +157,28 @@ src/energies_review_mcp/
   server.py            MCP tools, resources and prompts
   cli.py               energies-check command
 tests/                 unit tests, sample manuscript, MCP smoke test
-docs/                  rule sources, roadmap
+docs/                  rule sources, roadmap, README visuals and their build scripts
 ```
 
-## Help build it
-
-The heuristics get better with real cases. See [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contributions are:
-
-1. **False positives and false negatives**: a check that was wrong on your paper (send the snippet, not the paper).
-2. **Rule updates**: MDPI changes its instructions, and [docs/SOURCES.md](docs/SOURCES.md) records what each rule is based on and when it was last checked.
-3. **Domain add-ons**: checks for your subfield (PV, wind, batteries, hydrogen, HVDC, protection, markets…).
+</details>
 
 ## Disclaimer
 
-This kit is not affiliated with or endorsed by MDPI. The rules are a summary of MDPI's public author instructions; always confirm them on the journal's own pages. Do not upload confidential manuscripts you are reviewing to services the journal has not allowed. The MCP server runs locally, and only `verify_dois` contacts the internet (Crossref, sending DOIs only).
+This kit is not affiliated with or endorsed by MDPI. The rules summarise MDPI's public author instructions; always confirm them on the journal's own pages. Do not upload confidential manuscripts you are reviewing to services the journal has not allowed. The MCP server runs locally, and only `verify_dois` contacts the internet (Crossref, sending DOIs only).
 
-## License
+Licensed under [MIT](LICENSE).
 
-MIT
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg">
+  <img src="docs/assets/signature-light.svg" alt="Nihed, نهاد" width="200">
+</picture>
+
+Built by **Nihed Aouf**, Doctoral Researcher @ INLEC, Algeria.
+
+[Portfolio](https://nihed-aouf.vercel.app) · [Ordiq](https://ordiq.online) · [LinkedIn](https://www.linkedin.com/in/nihed-aouf/) · [GitHub](https://github.com/AoufNihed)
+
+</div>
