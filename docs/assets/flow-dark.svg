@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="Manuscript files, references, DOIs and statements flow into one check, which produces a review report, a fix list and a checklist table">
+<title>One flow: manuscript in, review out</title>
+<style>
+  .flow { fill: none; stroke: #8A94A6; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 4 7; animation: flow 1.2s linear infinite; }
+  .dot { fill: #0E1A3A; animation: signal 2.4s cubic-bezier(.22,1,.36,1) infinite; }
+  @keyframes flow { to { stroke-dashoffset: -22; } }
+  @keyframes signal { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 70% { opacity: 1; } 100% { transform: translateX(62px); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .flow, .dot { animation: none; } .dot { opacity: 0; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1B2A52"/><stop offset="0.55" stop-color="#0E1A3A"/><stop offset="1" stop-color="#0A1330"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.78" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#8A94A6" stop-opacity="0.22"/><stop offset="1" stop-color="#8A94A6" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="380" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="380" rx="24" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1279" height="379" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+<text x="250" y="78" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#DEE1E6">PDF</text><path class="flow" d="M266 70 C 330 70, 320 178, 380 178"/><text x="250" y="126" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#DEE1E6">Word</text><path class="flow" d="M266 118 C 330 118, 320 178, 380 178"/><text x="250" y="174" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#DEE1E6">LaTeX</text><path class="flow" d="M266 166 C 330 166, 320 190, 380 190"/><text x="250" y="222" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#DEE1E6">References</text><path class="flow" d="M266 214 C 330 214, 320 190, 380 190"/><text x="250" y="270" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#DEE1E6">DOIs</text><path class="flow" d="M266 262 C 330 262, 320 202, 380 202"/><text x="250" y="318" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#DEE1E6">Statements</text><path class="flow" d="M266 310 C 330 310, 320 202, 380 202"/><rect x="384" y="172" width="96" height="7" rx="3.5" fill="#8A94A6"/><rect x="384" y="184" width="96" height="7" rx="3.5" fill="#8A94A6"/><rect x="384" y="196" width="96" height="7" rx="3.5" fill="#8A94A6"/><circle cx="540" cy="190" r="50" fill="none" stroke="#FFFFFF" stroke-width="20"/><path d="M518 191 l15 15 l27 -30" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="600" y="180" width="90" height="20" rx="10" fill="#FFFFFF"/><circle class="dot" cx="612" cy="190" r="4"/><path class="flow" d="M700 190 C 760 190, 750 130, 810 130"/><rect x="820" y="108" width="204" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/><text x="844" y="137" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Review report</text><path class="flow" d="M700 190 C 760 190, 750 190, 810 190"/><rect x="820" y="168" width="144" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/><text x="844" y="197" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Fix list</text><path class="flow" d="M700 190 C 760 190, 750 250, 810 250"/><rect x="820" y="228" width="228" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/><text x="844" y="257" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Checklist table</text>
+<text x="1208" y="344" text-anchor="end" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Every manuscript. One review flow.</text>
+</svg>

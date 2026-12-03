@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 390" width="1280" height="390" role="img" aria-label="Energies Review Kit: review MDPI Energies manuscripts with Claude skills, an MCP server and a CLI">
+<title>Energies Review Kit</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#F3F5F8"/><stop offset="1" stop-color="#E8ECF2"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.78" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#8A94A6" stop-opacity="0.22"/><stop offset="1" stop-color="#8A94A6" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="390" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="390" rx="24" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1279" height="389" rx="24" fill="none" stroke="#0E1A3A" stroke-opacity="0.12"/>
+<g transform="translate(72 78) scale(1.0)">
+  <rect x="0" y="-11" width="30" height="5" rx="2.5" fill="#8A94A6"/>
+  <rect x="0" y="-2.5" width="30" height="5" rx="2.5" fill="#8A94A6"/>
+  <rect x="0" y="6" width="30" height="5" rx="2.5" fill="#8A94A6"/>
+  <circle cx="52" cy="0" r="15" fill="none" stroke="#0E1A3A" stroke-width="7"/>
+  <path d="M45.5 0.5 l4.5 4.5 l8 -9" fill="none" stroke="#0E1A3A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="-3.5" width="26" height="7" rx="3.5" fill="#0E1A3A"/>
+</g>
+<text x="186" y="85" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#0E1A3A">energies review kit</text>
+<text x="72" y="178" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#0E1A3A">Every manuscript.</text>
+<text x="72" y="238" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#0E1A3A">One review flow.</text>
+<text x="72" y="276" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5B6577">Reviewing and pre-submission checks for MDPI Energies, built for energy researchers.</text>
+<rect x="72" y="300" width="130" height="34" rx="17" fill="#0E1A3A" fill-opacity="0.06" stroke="#0E1A3A" stroke-opacity="0.12"/>
+<text x="137.0" y="322" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0E1A3A">Claude skills</text><rect x="214" y="300" width="120" height="34" rx="17" fill="#0E1A3A" fill-opacity="0.06" stroke="#0E1A3A" stroke-opacity="0.12"/>
+<text x="274.0" y="322" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0E1A3A">MCP server</text><rect x="346" y="300" width="64" height="34" rx="17" fill="#0E1A3A" fill-opacity="0.06" stroke="#0E1A3A" stroke-opacity="0.12"/>
+<text x="378.0" y="322" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0E1A3A">CLI</text><rect x="422" y="300" width="170" height="34" rx="17" fill="#0E1A3A" fill-opacity="0.06" stroke="#0E1A3A" stroke-opacity="0.12"/>
+<text x="507.0" y="322" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0E1A3A">Crossref DOI check</text>
+<g transform="translate(900 70)">
+  <rect x="0" y="0" width="300" height="280" rx="20" fill="#0E1A3A" fill-opacity="0.045" stroke="#0E1A3A" stroke-opacity="0.12"/>
+  <text x="24" y="40" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0E1A3A">Manuscript · Energies</text>
+  <text x="24" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6577">automated checks</text>
+  <line x1="24" y1="76" x2="276" y2="76" stroke="#0E1A3A" stroke-opacity="0.12"/>
+  <circle cx="34" cy="102" r="9" fill="#0E1A3A"/>
+<path d="M30 102 l3 3 l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="52" y="107" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2A3553">Abstract ≤ 200 words</text>
+  <circle cx="34" cy="136" r="9" fill="#0E1A3A"/>
+<path d="M30 136 l3 3 l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="52" y="141" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2A3553">Data availability statement</text>
+  <circle cx="34" cy="170" r="9" fill="#0E1A3A"/>
+<path d="M30 170 l3 3 l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="52" y="175" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2A3553">References in citation order</text>
+  <circle cx="34" cy="204" r="9" fill="#0E1A3A"/>
+<path d="M30 204 l3 3 l5.5 -6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="52" y="209" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2A3553">DOIs resolve on Crossref</text>
+  <circle cx="34" cy="238" r="9" fill="none" stroke="#5B6577" stroke-width="2"/>
+  <text x="52" y="243" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5B6577">Soundness: you decide</text>
+</g>
+</svg>

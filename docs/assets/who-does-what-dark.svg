@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Who does what: skills guide, the MCP server checks, the reviewer decides">
+<title>Who does what</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1B2A52"/><stop offset="0.55" stop-color="#0E1A3A"/><stop offset="1" stop-color="#0A1330"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.78" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#8A94A6" stop-opacity="0.22"/><stop offset="1" stop-color="#8A94A6" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="640" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="640" rx="24" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1279" height="639" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+<rect x="1076" y="56" width="132" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+<text x="1142.0" y="78" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF">Who does what</text>
+<text x="72" y="104" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#FFFFFF">Tools where they help.</text>
+<text x="72" y="156" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#FFFFFF">Reviewers where it counts.</text>
+<text x="72" y="196" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8A94A6">The tools read and check. Judgement on novelty and soundness stays with a person.</text>
+<rect x="72" y="232" width="352" height="350" rx="22" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+<rect x="100" y="260" width="26" height="32" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><line x1="106" y1="270" x2="120" y2="270" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><line x1="106" y1="278" x2="120" y2="278" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><line x1="106" y1="286" x2="115" y2="286" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="100" y="332" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Skills</text>
+<text x="100" y="356" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8A94A6">guide</text>
+<line x1="100" y1="368" x2="396" y2="368" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="112" cy="394" r="9" fill="#FFFFFF"/>
+<path d="M108 394 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="132" y="399" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Review method, step by step</text><line x1="100" y1="418" x2="396" y2="418" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="112" cy="444" r="9" fill="#FFFFFF"/>
+<path d="M108 444 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="132" y="449" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Compliance checklist</text><line x1="100" y1="468" x2="396" y2="468" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="112" cy="494" r="9" fill="#FFFFFF"/>
+<path d="M108 494 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="132" y="499" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Ethics &amp; data checklist</text><line x1="100" y1="518" x2="396" y2="518" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="112" cy="544" r="9" fill="#FFFFFF"/>
+<path d="M108 544 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="132" y="549" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">MDPI report format</text><path d="M434.0 407 h16 m-6 -6 l6 6 l-6 6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="460" y="232" width="352" height="350" rx="22" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+<g transform="translate(488 276) scale(0.55)">
+  <rect x="0" y="-11" width="30" height="5" rx="2.5" fill="#8A94A6"/>
+  <rect x="0" y="-2.5" width="30" height="5" rx="2.5" fill="#8A94A6"/>
+  <rect x="0" y="6" width="30" height="5" rx="2.5" fill="#8A94A6"/>
+  <circle cx="52" cy="0" r="15" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="M45.5 0.5 l4.5 4.5 l8 -9" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="-3.5" width="26" height="7" rx="3.5" fill="#FFFFFF"/>
+</g>
+<text x="488" y="332" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">MCP server</text>
+<text x="488" y="356" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8A94A6">checks</text>
+<line x1="488" y1="368" x2="784" y2="368" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="500" cy="394" r="9" fill="#FFFFFF"/>
+<path d="M496 394 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="520" y="399" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Reads PDF, DOCX, LaTeX</text><line x1="488" y1="418" x2="784" y2="418" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="500" cy="444" r="9" fill="#FFFFFF"/>
+<path d="M496 444 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="520" y="449" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Flags PASS / PARTIAL / FAIL</text><line x1="488" y1="468" x2="784" y2="468" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="500" cy="494" r="9" fill="#FFFFFF"/>
+<path d="M496 494 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="520" y="499" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Checks references &amp; DOIs</text><line x1="488" y1="518" x2="784" y2="518" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="500" cy="544" r="9" fill="#FFFFFF"/>
+<path d="M496 544 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="520" y="549" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Cites line numbers</text><path d="M822.0 407 h16 m-6 -6 l6 6 l-6 6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="848" y="232" width="352" height="350" rx="22" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="889" cy="268" r="7" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><path d="M876 292 c2 -10 24 -10 26 0" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="876" y="332" font-family="Manrope, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Reviewer</text>
+<text x="876" y="356" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8A94A6">decides</text>
+<line x1="876" y1="368" x2="1172" y2="368" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="888" cy="394" r="9" fill="#FFFFFF"/>
+<path d="M884 394 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="908" y="399" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Novelty and soundness</text><line x1="876" y1="418" x2="1172" y2="418" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="888" cy="444" r="9" fill="#FFFFFF"/>
+<path d="M884 444 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="908" y="449" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Fair baselines</text><line x1="876" y1="468" x2="1172" y2="468" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="888" cy="494" r="9" fill="#FFFFFF"/>
+<path d="M884 494 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="908" y="499" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Confidential notes</text><line x1="876" y1="518" x2="1172" y2="518" stroke="#FFFFFF" stroke-opacity="0.14"/><circle cx="888" cy="544" r="9" fill="#FFFFFF"/>
+<path d="M884 544 l3 3 l5.5 -6" fill="none" stroke="#0E1A3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="908" y="549" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#DEE1E6">Final recommendation</text>
+</svg>

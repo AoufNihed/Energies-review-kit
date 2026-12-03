@@ -1,3 +1,12 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <img src="docs/assets/banner-light.svg" alt="Energies Review Kit: every manuscript, one review flow" width="100%">
+</picture>
+
+</div>
+
 # Energies Review Kit
 
 Claude skills and an MCP server for reviewing manuscripts for **MDPI _Energies_**. You can use it as an invited reviewer or as an author checking a paper before submission.
@@ -7,6 +16,18 @@ Claude skills and an MCP server for reviewing manuscripts for **MDPI _Energies_*
 - **A command-line tool** (`energies-check`) runs the same checks without Claude.
 
 > The checks are evidence for a human reviewer, not the verdict. Novelty, soundness and fairness of baselines stay with you.
+
+## How it works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/flow-dark.svg">
+  <img src="docs/assets/flow-light.svg" alt="PDF, Word, LaTeX, references, DOIs and statements go into one check, which gives a review report, a fix list and a checklist table" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/who-does-what-dark.svg">
+  <img src="docs/assets/who-does-what-light.svg" alt="Who does what: the skills guide, the MCP server checks, the reviewer decides" width="100%">
+</picture>
 
 ## What it checks
 
@@ -28,7 +49,7 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/) (it insta
 ### Option A: Claude Code plugin (skills + MCP server together)
 
 ```
-/plugin marketplace add AoufNihed/energies-review-kit
+/plugin marketplace add AoufNihed/Energies-review-kit
 /plugin install energies-review-kit@energies-review-kit
 ```
 
@@ -39,7 +60,7 @@ For a local copy, use the folder path instead of the GitHub name: `/plugin marke
 Claude Code:
 
 ```
-claude mcp add energies-review -- uvx --from git+https://github.com/AoufNihed/energies-review-kit energies-review-mcp
+claude mcp add energies-review -- uvx --from git+https://github.com/AoufNihed/Energies-review-kit energies-review-mcp
 ```
 
 Claude Desktop: add this to `claude_desktop_config.json` (Settings → Developer → Edit Config):
@@ -49,7 +70,7 @@ Claude Desktop: add this to `claude_desktop_config.json` (Settings → Developer
   "mcpServers": {
     "energies-review": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/AoufNihed/energies-review-kit", "energies-review-mcp"]
+      "args": ["--from", "git+https://github.com/AoufNihed/Energies-review-kit", "energies-review-mcp"]
     }
   }
 }
@@ -60,8 +81,8 @@ To install the skills on claude.ai or in Claude Desktop, zip each folder under `
 ### Option C: command line only
 
 ```
-uvx --from git+https://github.com/AoufNihed/energies-review-kit energies-check paper.pdf
-uvx --from git+https://github.com/AoufNihed/energies-review-kit energies-check paper.docx --dois --json
+uvx --from git+https://github.com/AoufNihed/Energies-review-kit energies-check paper.pdf
+uvx --from git+https://github.com/AoufNihed/Energies-review-kit energies-check paper.docx --dois --json
 ```
 
 ## Use
