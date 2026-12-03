@@ -1,0 +1,10 @@
+{
+  "name": "energies-review-kit",
+  "version": "0.1.0",
+  "description": "Review manuscripts for MDPI Energies: reviewer reports and pre-submission checks, with an MCP server that runs automated compliance, reference, data and ethics checks.",
+  "author": {
+    "name": "Energies Review Kit contributors"
+  },
+  "keywords": ["mdpi", "energies", "peer-review", "manuscript", "power-systems", "research"],
+  "license": "MIT"
+}

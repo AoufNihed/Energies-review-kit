@@ -1,0 +1,13 @@
+{
+  "name": "energies-review-kit",
+  "owner": {
+    "name": "Energies Review Kit contributors"
+  },
+  "plugins": [
+    {
+      "name": "energies-review-kit",
+      "source": "./",
+      "description": "MDPI Energies manuscript review skills + automated-check MCP server."
+    }
+  ]
+}
